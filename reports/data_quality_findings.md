@@ -79,4 +79,40 @@ Further validation of category totals and daily sales trends is required before 
 
 ### Project Status
 
-Day 4 – Exploratory Data Analysis: In progress / findings documented.
+# Business Anomaly Detection Findings
+
+## 1. Project Objective
+The objective was to identify unusual business transactions using rule-based anomaly detection.
+
+## 2. Anomaly Detection Results
+
+| Anomaly Type | Transactions |
+|---|---:|
+| High Discount | 5 |
+| Negative Profit | 10 |
+| High Sales | 10 |
+| High Quantity | 0 |
+
+## 3. Business Insights
+
+- **High Discount:** 5 transactions had discounts greater than 50%. These may require review to ensure discounts are authorized.
+- **Negative Profit:** 10 transactions resulted in losses. These should be investigated to understand their causes.
+- **High Sales:** 10 transactions had unusually high sales values. These may represent large orders or exceptional sales.
+- **High Quantity:** No transactions crossed the high-quantity threshold.
+
+## 4. Methodology
+- Used rule-based anomaly detection.
+- Identified discounts greater than 0.5 (50%).
+- Identified transactions with negative profit.
+- Used the 99th percentile to identify unusually high sales and quantities.
+- Exported detected transactions and summary results into CSV files.
+
+## 5. Output Files
+- detected_anomalies.csv
+- anomaly_summary.csv
+- anomaly_summary.png
+
+## 6. Conclusion
+The system identified unusual transactions that may need further business investigation. These findings can help businesses monitor losses, review discounts and understand unusually large transactions.
+
+**Project Status:**  – Completed

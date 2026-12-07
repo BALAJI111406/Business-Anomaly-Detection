@@ -1,0 +1,21 @@
+Transaction_ID,Transaction_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Discount,Sales,Cost,Profit,Payment_Method,Anomaly_Type,High_Discount_Anomaly,Negative_Profit_Anomaly,High_Sales_Anomaly,High_Quantity_Anomaly
+T0039,2026-12-03 19:13:00,C0151,Laptop,Electronics,5,55000,0.05,262434.99,192760.94,69674.05,Credit Card,Normal,False,False,True,False
+T0172,2026-12-04 04:03:00,C0042,Table,Furniture,2,12000,0.01,23768.58,35652.87,-11884.29,Credit Card,Negative Profit,False,True,False,False
+T0192,2026-12-06 00:55:00,C0120,Headphones,Electronics,5,2500,0.07,11583.85,17375.775,-5791.925000000001,Cash,Negative Profit,False,True,False,False
+T0248,2026-11-30 02:10:00,C0093,Laptop,Electronics,5,55000,0.02,269121.77,203920.47,65201.3,Cash,Normal,False,False,True,False
+T0277,2026-12-03 13:20:00,C0004,Laptop,Electronics,4,55000,0.12,194189.23,291283.84500000003,-97094.61500000002,Debit Card,Negative Profit,False,True,False,False
+T0310,2026-12-05 10:18:00,C0174,T-Shirt,Fashion,3,800,0.8,480.0,1510.55,-1030.55,Credit Card,High Discount,True,True,False,False
+T0353,2026-12-03 13:22:00,C0029,Laptop,Electronics,5,55000,0.03,267975.76,217029.99,50945.77,UPI,Normal,False,False,True,False
+T0441,2026-12-05 15:48:00,C0045,Laptop,Electronics,5,55000,0.03,267810.93,216062.3,51748.63,Credit Card,Normal,False,False,True,False
+T0479,2026-11-29 15:22:00,C0197,Laptop,Electronics,2,55000,0.8,22000.0,82691.55,-60691.55,Cash,High Discount,True,True,False,False
+T0511,2026-12-05 09:08:00,C0197,Laptop,Electronics,5,55000,0.07,255766.32,187100.35,68665.97,Debit Card,Normal,False,False,True,False
+T0533,2026-12-01 02:27:00,C0045,Laptop,Electronics,5,55000,0.01,272692.68,201359.22,71333.46,Debit Card,Normal,False,False,True,False
+T0545,2026-12-06 05:55:00,C0092,Laptop,Electronics,5,55000,0.19,1791643.2,203569.29,163088.88,Debit Card,High Sales,False,False,True,False
+T0725,2026-12-01 11:46:00,C0074,Laptop,Electronics,5,55000,0.0,273799.71,155949.28,117850.43,UPI,Normal,False,False,True,False
+T0759,2026-12-04 05:28:00,C0197,Laptop,Electronics,5,55000,0.03,265882.4,169711.7,96170.7,Credit Card,Normal,False,False,True,False
+T0773,2026-11-30 04:55:00,C0195,Laptop,Electronics,5,55000,0.04,263924.99,152288.86,111636.13,UPI,Normal,False,False,True,False
+T0822,2026-11-30 10:43:00,C0029,Chair,Furniture,5,6000,0.8,6000.0,23081.03,-17081.03,Credit Card,High Discount,True,True,False,False
+T0887,2026-12-04 15:24:00,C0116,Laptop,Electronics,4,55000,0.8,44000.0,127073.75,-83073.75,Cash,High Discount,True,True,False,False
+T0923,2026-12-04 19:02:00,C0013,Laptop,Electronics,3,55000,0.17,137629.98,206444.97000000003,-68814.99000000002,UPI,Negative Profit,False,True,False,False
+T0940,2026-12-01 07:13:00,C0091,Mobile,Electronics,5,20000,0.8,20000.0,56443.3,-36443.3,Cash,High Discount,True,True,False,False
+T0974,2026-11-30 08:40:00,C0051,Headphones,Electronics,4,2500,0.14,8594.73,12892.095,-4297.365,Credit Card,Negative Profit,False,True,False,False
